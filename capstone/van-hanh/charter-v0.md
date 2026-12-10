@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm 3LonCoca
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–8 từ fork Ngày 8. Ngày 9 điền mục "Bộ máy quản trị AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -81,15 +81,11 @@
 
 ## Tuân thủ pháp luật về AI
 
-Điền ở Ngày 8.
-
-> Thay dòng "Điền ở Ngày 8." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi (Luật 134/2025; EU AI Act nếu có hệ thống dùng ở EU): <...>
-> - Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau: <link capstone/khung-ai/xep-loai-rui-ro.csv>
-> - Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: <...>
-> - Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành (ví dụ trước 2/12/2027 cho hệ thống thuộc Phụ lục III): <...>
-> - Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: <...>
+- **Thị trường và luật áp dụng:** CaseCo hoạt động tại Việt Nam, chuẩn bị mở dịch vụ tại Ba Lan (EU). Áp dụng Luật 134/2025/QH15, NĐ 142/2026/NĐ-CP và QĐ 33/2026/QĐ-TTg cho hoạt động tại Việt Nam; EU AI Act (Điều 2) cho hệ thống đưa ra thị trường EU hoặc có đầu ra được dùng ở EU. Luật 91/2025 về dữ liệu cá nhân vẫn áp dụng theo phạm vi của luật. Đây là phương án quản trị giả định theo tài liệu Lab, không phải xác nhận CaseCo đã triển khai.
+- **Xếp loại:** Theo 7 hệ thống AI trong danh mục tham khảo, giả định xem xét mở rộng sang Ba Lan: EU có 3 CAO (A05, A08, A10), 1 MINH_BACH (A06), 3 TOI_THIEU (A01, A03, A11); Việt Nam có 0 CAO, 1 TRUNG_BINH (A06), 6 THAP. A05, A08, A10 chênh lệch lớn giữa hai luật; A05/A08 được xếp CAO theo giả định chức năng ảnh hưởng điều kiện làm việc của tài xế theo Phụ lục III điểm 4(b), vẫn cần Pháp chế xác minh trước khi triển khai thực tế tại EU. A11 chỉ xếp tối thiểu theo giả định xác minh 1:1, không dùng để quản lý lao động. Xem [xep-loai-rui-ro.csv](../khung-ai/xep-loai-rui-ro.csv).
+- **Tự phân loại và ký hồ sơ:** Nhà cung cấp tự phân loại trước khi đưa hệ thống vào sử dụng (Điều 10 Luật 134/2025). Owner nghiệp vụ trong bảng xếp loại chịu trách nhiệm lập, ký xác nhận nội bộ hồ sơ với Pháp chế/DPO rà soát; người đại diện có thẩm quyền của CaseCo ký và gửi hồ sơ phân loại mức trung bình/cao qua Cổng một cửa về AI. Khi mua hệ thống (A11), Owner kiểm bằng chứng phân loại của nhà cung cấp, phối hợp phân loại lại nếu sửa đổi hoặc đổi mục đích làm tăng rủi ro. IT/Data Engineering hỗ trợ kỹ thuật và bằng chứng, không tự ký thay Owner. Rà lại trước mỗi phiên bản hoặc khi đổi chức năng, thị trường, vai trò hay nhóm bị ảnh hưởng.
+- **Ba ưu tiên và thời hạn nội bộ:** (1) Trước mọi lần đưa vào sử dụng, hoàn thiện tự phân loại VN (VN-PL) và với A06 hoàn tất hồ sơ/thông báo, minh bạch AI (VN-MB, EU-T50-1); hạn nội bộ đề xuất 2026-12 (Điều 50 EU đã áp dụng từ 02/08/2026 theo tài liệu Lab). (2) A05/A08/A10 xây dựng quản lý rủi ro, quản trị dữ liệu và giám sát của con người (EU-RM, EU-DG, EU-HO), có hồ sơ kỹ thuật, nhật ký, chất lượng, kiểm thử và quyền dừng; Owner hoàn tất trước khi triển khai và đặt mốc nội bộ 2027-11. (3) Nếu CaseCo là nhà cung cấp ngoài EU của hệ thống cao, hoàn tất đại diện EU, đánh giá sự phù hợp, đăng ký (EU-AR, EU-CA, EU-REG), cùng nghĩa vụ giám sát sau đưa ra thị trường; mốc nội bộ 2027-11, trước 02/12/2027 cho Phụ lục III theo bản tóm tắt của Lab. Chặn đưa vào sử dụng khi thiếu nghĩa vụ đến hạn.
+- **Khung quản lý:** Dùng NIST AI RMF để tổ chức thực thi: GOVERN giao Owner, chính sách và năng lực AI; MAP nhận diện hệ thống, bối cảnh, người bị ảnh hưởng và phạm vi pháp luật; MEASURE kiểm thử công bằng, an toàn, độ chính xác và minh bạch; MANAGE ưu tiên rủi ro, chặn phát hành, ứng phó và khiếu nại. Dùng ISO/IEC 42001 làm khung tham chiếu hệ thống quản lý AI, chuẩn hóa quy trình, bằng chứng, đánh giá nội bộ và cải tiến liên tục. Hai khung hỗ trợ tuân thủ chứ không thay thế nghĩa vụ pháp luật; không tuyên bố đã được chứng nhận.
 
 ## Bộ máy quản trị AI
 
