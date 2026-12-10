@@ -14,3 +14,5 @@
 - `ket-qua/so-dang-ky-lab.md`
 - `du-lieu/quy-tac-phan-cap.md`
 - `du-lieu/ho-so-hoi-dong.md`
+- `du-lieu/tom-tat-bo-may-va-mrm.md`
+- `du-lieu/tom-tat-danh-gia-tac-dong.md`
