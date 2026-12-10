@@ -33,13 +33,13 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @phamtuan2xx3-alt
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Xây dựng phân công song song (`PHAN_CONG.md`, `TEAM.md`), hoàn thành đánh giá tác động T1 BonusFit (`ngay-09/danh-gia-tac-dong.md`), lập sổ đăng ký AI 7 hệ thống (`capstone/khung-ai/so-dang-ky-ai.csv`), lập đánh giá tác động Checkpoint 2 cho A08 SafeScore (`capstone/khung-ai/danh-gia-tac-dong.md`), đồng bộ mục Ngày 8 và viết mục Bộ máy quản trị AI trong `capstone/van-hanh/charter-v0.md`, soát chéo và chạy `labkit`.
+- Điều học được: Cách tách bạch DPIA (quyền riêng tư dữ liệu) với đánh giá tác động AI (công bằng thu nhập, an toàn và giám sát con người), giữ nghiêm tách nhiệm vụ Ba tuyến (không để Tuyến 2 tự sở hữu hệ thống như A05 hay làm thay biện pháp của Tuyến 1), và đồng bộ nhất quán giữa sổ đăng ký AI, chính sách AI và Charter.
 
 ### @NguyenQuangDao
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành quyết định của Ủy ban Quản trị AI cho hồ sơ DriverFast v2 (`ngay-09/hoi-dong.md`), sàng lọc cấm, phân cấp, xác định người phê duyệt, bằng chứng và ghi sổ tiếp nhận cho bốn đề xuất T1–T4 (`ngay-09/tiep-nhan.csv`, `ket-qua/so-dang-ky-lab.md`) và ghi chép `ngay-09/lab-9.md`.
+- Điều học được: Trả lại hồ sơ (`TRA_LAI`) khi thiếu kiểm định độc lập hoặc bằng chứng cốt lõi là quyết định đúng thẩm quyền của Ủy ban; phân tầng tiếp nhận theo quy tắc R0–R3c giúp loại sớm đề xuất bị cấm (T4) và giảm tải để Ủy ban tập trung vào hệ thống rủi ro cao (T1).
 
 ### @uscalurn
 

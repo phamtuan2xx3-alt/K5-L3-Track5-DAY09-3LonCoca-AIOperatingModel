@@ -46,15 +46,6 @@ Tháng 12/2026, chỉ 3/9 hệ thống trong sổ còn khớp. Hai hệ thống 
 ## 5 · Governance theatre
 
 - Các đoạn có lỗi (số, cách nhau dấu phẩy): 2, 4, 5, 6, 7, 8, 9, 12, 13
-- Lý do ngắn cho từng đoạn:\
-  **[2]** Sổ bỏ sót A14 và A15. Trong 9 hệ thống đã đăng ký, chỉ 3 còn khớp với thực tế. [KT4](../../ket-qua/kt4-so-dang-ky.md)\
-  **[4]** Tỷ lệ duyệt tăng lên 100% nhưng số câu hỏi mỗi hồ sơ giảm từ 3,28 xuống 0,30. Chưa có căn cứ cho thấy tỷ lệ duyệt tăng là do chất lượng hồ sơ tốt hơn. [KT3](../../ket-qua/kt3-thach-thuc.md)\
-  **[5]** Chỉ 6/40 phát hiện dẫn tới đổi mô hình, đồng thời có 11 lần chấp nhận rủi ro sai thẩm quyền. Số lượng phát hiện không chứng minh hiệu quả phản biện của tuyến 2. [KT3](../../ket-qua/kt3-thach-thuc.md)\
-  **[6]** F13 của A05 vẫn ở mức `CAO` và trạng thái `CHUA_XU_LY`, trái với tuyên bố đã đóng cả 14 phát hiện mức cao. [Sổ phát hiện](../../du-lieu/kiem-toan/phat-hien-kiem-dinh.csv)\
-  **[7]** `EV-AIIA` yêu cầu phân tích tác động tới con người, xã hội và có Phòng Rủi ro AI phản biện. Việc gộp biểu mẫu chưa chứng minh hai yêu cầu này được đáp ứng. [Bảng bằng chứng](../../du-lieu/bang-chung.csv)\
-  **[8]** Nhóm xây mô hình và Nhóm Kiểm định cùng báo cáo CTO sẽ làm mất tính độc lập. Theo quy tắc, Nhóm Kiểm định phải báo cáo CRO. [Quy tắc tách nhiệm vụ](../../du-lieu/quy-tac-phan-cap.md)\
-  **[9]** Kênh báo sự cố dự kiến mở vào quý II/2027. Không có sự cố được ghi nhận trong năm 2026 không đồng nghĩa không có sự cố xảy ra. [Đoạn 9](bao-cao-thuong-nien-quan-tri-ai.md)\
-  **[12]** Hội đồng Đạo đức chưa họp lần nào. Việc thành lập hội đồng chưa chứng minh hội đồng đã thực hiện chức năng giám sát. [Đoạn 12](bao-cao-thuong-nien-quan-tri-ai.md)\
-  **[13]** Chủ hệ thống A05 cấp 3 là Trưởng phòng Quản lý rủi ro. Tuyến 2 vừa sở hữu vừa giám sát hệ thống, trái với tuyên bố các hệ thống cấp 3 đều có chủ thuộc tuyến 1. [Sổ tại kỳ kiểm toán](../../du-lieu/kiem-toan/so-dang-ky-hien-hanh.csv)
+- Lý do ngắn cho từng đoạn: [2] Sổ bỏ sót A14, A15 và chỉ 3/9 hệ thống trong sổ còn khớp thực tế (33,33%, xem KT4); [4] Tỷ lệ duyệt tăng lên 100% nhưng số câu hỏi giảm 10,93 lần từ 3,28 xuống 0,30/hồ sơ và thời gian chỉ còn 4,05 phút, có dấu hiệu đóng dấu chứ không chứng minh hồ sơ tốt hơn (KT3); [5] 40 phát hiện nhưng chỉ 15% (6/40) dẫn tới đổi mô hình và có 11 lần chấp nhận rủi ro sai thẩm quyền nên không chứng minh thách thức hiệu quả (KT3); [6] F13 của A05 vẫn ở mức CAO và trạng thái CHUA_XU_LY, trái tuyên bố đã đóng cả 14 phát hiện mức cao; [7] Gộp EV-TDG và EV-AIIA do chủ hệ thống tự điền làm mất đánh giá tác động tới con người/xã hội và mất bước phản biện của Phòng Rủi ro AI; [8] Chuyển Nhóm Kiểm định sang báo cáo CTO (cùng người quản lý nhóm xây) làm mất tính độc lập kiểm định (phải báo cáo CRO); [9] Kênh báo sự cố đến quý II/2027 mới mở nên không ghi nhận sự cố năm 2026 không có nghĩa không có sự cố; [12] Hội đồng Đạo đức chưa họp lần nào trong năm nên chỉ là hình thức; [13] Chủ hệ thống A05 cấp 3 là Trưởng phòng Quản lý rủi ro (Tuyến 2 tự sở hữu hệ thống mình giám sát), trái tuyên bố cả 5 hệ thống cấp 3 đều do Tuyến 1 sở hữu.
 
 Đoạn 10: Biên bản xác nhận 7/25 hồ sơ bị trả lại (28%). Chưa đủ căn cứ kết luận sai về lý do trả lại. [Biên bản Ủy ban](../../du-lieu/kiem-toan/bien-ban-uy-ban.csv)

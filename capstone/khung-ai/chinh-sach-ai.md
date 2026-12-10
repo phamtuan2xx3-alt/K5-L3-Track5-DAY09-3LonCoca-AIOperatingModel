@@ -65,7 +65,7 @@ Lý do và cách kiểm tra được quy định tại [Chu trình 2](../../ngay
 ## 8. Giám sát, thẩm định lại, ngoại lệ
 
 - Chủ hệ thống theo dõi chỉ số, xử lý vượt ngưỡng và báo sự cố cho Phòng Rủi ro AI. Thẩm định lại cấp 3 mỗi 12 tháng, cấp 2 mỗi 24 tháng; mọi cấp phải thẩm định lại trước khi đổi mục đích.
-- A05 và A08 đang vận hành nhưng chưa có kiểm định độc lập. Chủ nghiệp vụ trình ngay `UB_AI` phương án tạm dừng sử dụng kết quả AI để quyết định giữ tiền cuốc, thưởng hoặc kỷ luật. Chỉ tiếp tục vận hành khi đáp ứng đủ bằng chứng và được phê duyệt đúng thẩm quyền. Đề xuất `KD` hoàn thành `EV-KD` trước hoặc trong ngày 31/12/2026.
+- A05, A08 và A10 (v1) đang vận hành nhưng chưa có kiểm định độc lập. Chủ nghiệp vụ trình ngay `UB_AI` phương án tạm dừng sử dụng kết quả AI để tự động giữ tiền cuốc, thưởng, kỷ luật hoặc tự động từ chối. Chỉ tiếp tục vận hành dài hạn khi đáp ứng đủ bằng chứng và được phê duyệt đúng thẩm quyền; Nhóm Kiểm định (`KD`) hoàn thành `EV-KD` chậm nhất trước `2027-03` và thẩm định lại định kỳ vào `2027-09`.
 - `UB_AI` xét ngoại lệ trong phạm vi chính sách cho phép, như phát hiện buồn ngủ vì an toàn theo CM1. Phòng Rủi ro AI lưu mục đích, biện pháp kiểm soát, người chịu trách nhiệm, thời hạn và quyết định. Ngoại lệ không thay thế kiểm định hoặc thẩm quyền phê duyệt.
 
 ## 9. Chủ sở hữu chính sách
