@@ -34,9 +34,9 @@ flowchart LR
     end
 
     subgraph W1["3 luồng độc lập song song"]
-        T1["@phamtuan2xx3-alt (Ôm trọn lab cũ)\n1. ngay-09/danh-gia-tac-dong.md (16đ)\n2. capstone/so-dang-ky-ai.csv\n3. capstone/danh-gia-tac-dong.md (A08 SafeScore)"]
+        T1["@phamtuan2xx3-alt (Ôm trọn lab cũ)\n1. ngay-09/danh-gia-tac-dong.md (16đ)\n2. capstone/khung-ai/so-dang-ky-ai.csv\n3. capstone/khung-ai/danh-gia-tac-dong.md (A08 SafeScore)"]
         D1["@NguyenQuangDao (0 lab cũ · 42đ)\n1. hoi-dong.md (8đ)\n2. tiep-nhan.csv + so-dang-ky-lab.md (28đ)\n3. lab-9.md (6đ)"]
-        N1["@uscalurn (0 lab cũ · 42đ + CS AI)\n1. ba-tuyen.csv (6đ)\n2. cam-su-dung.md (6đ)\n3. capstone/chinh-sach-ai.md\n4. Phần B: kt1..kt4 + tra-loi.md (30đ)"]
+        N1["@uscalurn (0 lab cũ · 42đ + CS AI)\n1. ba-tuyen.csv (6đ)\n2. cam-su-dung.md (6đ)\n3. capstone/khung-ai/chinh-sach-ai.md\n4. Phần B: kt1..kt4 + tra-loi.md (30đ)"]
     end
 
     SYNC1["Điểm đồng bộ\nNhân gửi ba-tuyen.csv, cam-su-dung.md, chinh-sach-ai.md cho Tuấn\nTuấn điền Charter Ngày 9 & chạy chung kiem_so_dang_ky.py"]
@@ -82,8 +82,8 @@ flowchart LR
   1. **Chu trình 3 (8đ):** Viết `ngay-09/hoi-dong.md` (đọc `du-lieu/ho-so-hoi-dong.md`, đóng vai Ủy ban quyết định hồ sơ DriverFast v2, liệt kê bằng chứng còn thiếu theo mã trong `du-lieu/bang-chung.csv`, nêu 2 lý do và việc phải làm). Tự kiểm: `py scripts/kiem_hoi_dong.py`.
   2. **Lab 9 bước 1–4 (28đ):** Điền `ngay-09/tiep-nhan.csv` cho `T1–T4` theo `du-lieu/de-xuat-tiep-nhan.md` và `du-lieu/quy-tac-phan-cap.md` (lưu ý theo `docs/handouts/22-huong-dan-lab-9.md`: *tài xế ở Ba Lan được coi là người lao động*, không cần mở repo Ngày 8). Chạy `py scripts/kiem_tiep_nhan.py` để tự kiểm và sinh `ket-qua/so-dang-ky-lab.md`.
   3. **Lab 9 bước 6 (6đ):** Viết `ngay-09/lab-9.md` (trả lời 3 câu bằng ví dụ cụ thể từ `tiep-nhan.csv` và `ket-qua/so-dang-ky-lab.md` mình vừa làm, ghi nguồn đã kiểm lại).
-- **Điểm phải đợi:**
-  - **Không phải đợi ai** khi làm bài (chỉ mặc nhiên giữ nhất quán xếp `T1 BonusFit` ở cấp `CAP_3` để khớp với bài đánh giá tác động bước 5 của Tuấn).
+- **Điểm phải đợi & đồng bộ với Tuấn:**
+  - **Không phải đợi ai** khi làm bài, nhưng cần đồng bộ với bài của Tuấn ở 2 điểm: (i) thống nhất `T1 BonusFit` ở cấp `CAP_3` (`quy_tac = R3a;R3b;R2a;R2b`, bằng chứng tối thiểu `EV-HS;EV-AIIA;EV-DS;EV-KD;EV-MC;EV-GS;EV-CN;EV-PC;EV-DPIA`), và (ii) câu 3 trong `ngay-09/lab-9.md` (*"Với BonusFit, bằng chứng nào khó có nhất, và vì sao"*) bám sát phân tích đánh giá tác động của Tuấn.
   - Xong bài thì push lên `main` và gửi đoạn `INDIVIDUAL` cho Tuấn cập nhật `TEAM.md`.
 
 ---
@@ -147,3 +147,10 @@ py -m labkit
 py -m labkit --capstone
 py scripts/kiem_danh_gia.py capstone/khung-ai/danh-gia-tac-dong.md
 ```
+
+## 7. Mốc nộp cá nhân bắt buộc (Cả 3 thành viên)
+
+Theo `SUBMISSION.md`, `RUBRIC.md` và `docs/handouts/23-phieu-ra-lop-va-bai-ve-nha.md`:
+1. **Phiếu ra lớp (cá nhân, trên giấy, cuối buổi · 0–2 điểm):** mỗi bạn tự viết và nộp tại lớp.
+2. **Bài cá nhân sau buổi trên LMS (tối đa 400 chữ, trước Ngày 10):** dựa trên đánh giá tác động Capstone của nhóm — thống nhất cả 3 thành viên đều dùng chung hệ thống **`A08 SafeScore`** (`capstone/khung-ai/danh-gia-tac-dong.md`).
+3. **Link fork trên LMS & đọc chéo:** sau khi Tuấn chạy `py -m labkit --capstone` và push xong cuối buổi, cả 3 thành viên nộp **link fork `K5-L3-Track5-DAY09-3LonCoca-AIOperatingModel`** trên LMS và điền tên **nhóm đọc chéo sổ đăng ký AI** vào dòng 5 của `TEAM.md`.

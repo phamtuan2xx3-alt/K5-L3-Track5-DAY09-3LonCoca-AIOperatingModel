@@ -25,6 +25,8 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 | Chu trình 3 · Ủy ban quyết định | NguyenQuangDao | uscalurn | phamtuan2xx3-alt |
 | Lab 9 | NguyenQuangDao | phamtuan2xx3-alt | uscalurn |
 
+> *Ghi chú đồng bộ Git:* Bảng trên là vai điều phối luân phiên khi thảo luận nhóm; quyền giữ file chính và push code trên repo tuân theo cột **Phân công** ở trên và `PHAN_CONG.md` để không xung đột Git.
+
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
